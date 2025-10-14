@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>StepSense — Mobile Pedometer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+<header class="header">
+<h1>StepSense</h1>
+<p class="sub">Simple, beautiful pedometer — mobile first (km)</p>
+</header>
+
+
+<section class="card stats">
+<div class="big-number" id="steps">0</div>
+<div class="label">Steps</div>
+<div class="inline">
+<div>
+<div class="small-number" id="distance">0.00</div>
+<div class="label small">km</div>
+</div>
+<div>
+<div class="small-number" id="pace">—</div>
+<div class="label small">est. speed</div>
+</div>
+</div>
+</section>
+
+
+<section class="card controls">
+<button id="startBtn" class="primary">Start</button>
+<button id="resetBtn" class="muted">Reset</button>
+<label class="small">Stride length (m)</label>
+<input id="strideInput" type="number" step="0.01" value="0.78" min="0.4" max="1.2">
+</section>
+
+
+<section class="card info">
+<div class="row">
+<div>
+<div class="label">Location</div>
+<div id="location">—</div>
+</div>
+<div>
+<div class="label">Weather</div>
+<div id="weather">—</div>
+</div>
+</div>
+<div id="status" class="status">Permissions: Idle</div>
+</section>
+
+
+<footer class="footer">Deploy: GitHub Pages • Uses DeviceMotion & Geolocation</footer>
+</main>
+
+
+<script src="script.js"></script>
+</body>
+
+</html>
